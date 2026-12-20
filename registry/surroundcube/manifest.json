@@ -1,0 +1,42 @@
+{
+    "name": "SurroundCube",
+    "author": "Arial-Bold",
+    "description_short": "Test Utility for DTS 5.1 surround sound output from your GameCube through an HDMI adapter",
+    "description_long": "Sends DTS 5.1 surround through an HDMI adapter to your receiver. Play DTS music from your SD card (DTS CD rips are converted to 48 kHz live), test each speaker with a voice that names it, and fly a plane around your room in real-time encoded surround. WARNING: only use with a DTS receiver and on your first test start at low volume. If your system is incompatible it plays as loud static that can damage speakers and hearing. For the Carby/GCVideo: Sample Rate Hack off, volume 255.",
+    "category": "utilities",
+    "platforms": [
+        "gamecube",
+        "panasonic_q"
+    ],
+    "peripherals": [
+        "controller",
+        "sd2sp2",
+        "sd_gecko"
+    ],
+    "license": {
+        "spdx": "MIT AND LGPL-2.1-or-later",
+        "url": "https://github.com/Arial-Bold/SurroundCube/blob/main/LICENSE.txt",
+        "notes": "The app is MIT. It includes the dcaenc DTS encoder and the dcadec DTS decoder, both LGPL 2.1 or later; their source is in the repository."
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "Arial-Bold/SurroundCube",
+        "asset_pattern": "surroundcube*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "surroundcube*.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "surroundcube/",
+                "apps/surroundcube/"
+            ]
+        }
+    ]
+}
