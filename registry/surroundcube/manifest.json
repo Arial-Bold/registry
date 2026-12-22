@@ -21,13 +21,13 @@
     "source": {
         "type": "github_release",
         "repository": "Arial-Bold/SurroundCube",
-        "asset_pattern": "surroundcube*.zip"
+        "asset_pattern": "surroundcube.zip"
     },
     "treatments": [
         {
             "treatment": "archive.extract",
             "arguments": [
-                "surroundcube*.zip",
+                "surroundcube.zip",
                 "."
             ]
         },
